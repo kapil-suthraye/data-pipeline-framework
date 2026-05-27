@@ -1,0 +1,19 @@
+project:
+  name: data-pipeline-framework
+  environment: dev
+source:
+  type: csv
+  path: data/raw/customers.csv
+processing:
+  chunk_size: 1000
+  retry_attempts: 3
+validation:
+  required_columns:
+    - customer_id
+    - customer_name
+    - email
+    - updated_at
+bigquery:
+  project_id: data-pipeline-framework
+  dataset: analytics
+  table: customers

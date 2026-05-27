@@ -1,0 +1,10 @@
+pandas
+numpy
+pyyaml
+google-cloud-bigquery
+python-dotenv
+great-expectations
+pytest
+requests
+pyarrow
+fastparquet
